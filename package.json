@@ -1,0 +1,21 @@
+{
+  "name": "48-laws-of-power",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The 48 Laws of Power — a daily-repetition trainer that embeds each law through real-world scenario drills and spaced repetition.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "vite": "^8.0.1"
+  }
+}
